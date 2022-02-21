@@ -1,4 +1,4 @@
-## Flow ที่ออกแบบ
+## Flow
 1. ค้นหาสินค้าด้วยคำว่า "Camper beetle" หน้าเพจแสดงสินค้าทั้งหมด 4 ชิ้น
 2. กดเลือกสินค้าชิ้นที่ 2 เพื่อดูรายละเอียดสินค้า (รหัสสินค้า : 002)
 3. กดเพิ่มสินค้าลงตะกร้าสินค้า โดยเลือกสินค้า 1 ชิ้น หน้าเพจแสดงรายการสินค้าในตะกร้า
@@ -21,4 +21,4 @@
 |PUT|/api/confirm_order|Confirm order|JSON|JSON|
 |GET|/api/order_summary|Get order summary|JSON|JSON|
 
-## การทดสอบ TestCase
+## TestCase
