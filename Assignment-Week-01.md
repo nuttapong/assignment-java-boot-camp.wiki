@@ -17,3 +17,4 @@
 |GET|/api/get_product/{id}|Product detail|JSON|JSON|
 |POST|/api/add_to_cart|Add to cart|JSON|JSON|
 |GET|/api/cart_detail|Get cart detail|JSON|JSON|
+|GET|/api/shipping_address|Get shipping address|JSON|JSON|
