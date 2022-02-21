@@ -14,6 +14,6 @@
 |Method|Url|Description|Sample Valid Request Body|Sample Valid Response Body|
 |------|---|-----------|-------------------------|--------------------------|
 |GET|/api/search|Search product|JSON|JSON|
-|GET|/api/get_product/{id}|Choose product|JSON|JSON|
+|GET|/api/get_product/{id}|Product detail|JSON|JSON|
 |POST|/api/add_to_cart|Add to cart|JSON|JSON|
 |GET|/api/cart_detail|Get cart detail|JSON|JSON|
