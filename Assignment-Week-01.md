@@ -15,6 +15,10 @@
 |------|---|-----------|-------------------------|--------------------------|
 |GET|/api/search|Search product|JSON|JSON|
 |GET|/api/get_product/{id}|Product detail|JSON|JSON|
-|POST|/api/add_to_cart|Add to cart|JSON|JSON|
-|GET|/api/cart_detail|Get cart detail|JSON|JSON|
-|GET|/api/shipping_address|Get shipping address|JSON|JSON|
+|POST|/api/add_order|Add product to cart|JSON|JSON|
+|GET|/api/cart_detail|Show products in cart|JSON|JSON|
+|GET|/api/checkout|Get customer's shipping info and order summary|JSON|JSON|
+|GET|/api/payment_method|Get payment method|JSON|JSON|
+|PUT|/api/confirm_order|Confirm order|JSON|JSON|
+|GET|/api/order_summary|Get order summary|JSON|JSON|
+
