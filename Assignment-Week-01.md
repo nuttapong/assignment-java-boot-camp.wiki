@@ -2,7 +2,7 @@
 1. ค้นหาสินค้าด้วยคำว่า "Camper beetle" หน้าเพจแสดงสินค้าทั้งหมด 4 ชิ้น
 2. กดเลือกสินค้าชิ้นที่ 2 เพื่อดูรายละเอียดสินค้า (รหัสสินค้า : 18751)
 3. กดเพิ่มสินค้าลงตะกร้าสินค้า โดยเลือกสินค้า 1 ชิ้น หน้าเพจแสดงรายการสินค้าในตะกร้า
-4. กดปุ่ม checkout เพื่อแสดงข้อมูลการจัดส่ง 
+4. กดปุ่ม checkout เพื่อแสดงข้อมูลที่อยู่การจัดส่ง 
 5. กดปุ่ม "ดำเนินการต่อ" เพื่อเลือกวิธีชำระเงิน โดยกำหนดมีให้เลือก 3 ช่องทาง เก็บเงินปลายทาง, หักบัญชีธนาคาร และบัตรเครดิต
    โดยเลือกชำระเงินด้วยบัตรเครดิต
 6. กดยืนยันสั่งซื้อสินค้า
@@ -14,4 +14,6 @@
 |Method|Url|Description|Sample Valid Request Body|Sample Valid Response Body|
 |------|---|-----------|-------------------------|--------------------------|
 |GET|/api/search|Search product|JSON|JSON|
-|POST|/api/search|Search product|JSON|JSON|
+|GET|/api/get_product/{id}|Choose product|JSON|JSON|
+|POST|/api/add_to_cart|Add to cart|JSON|JSON|
+|GET|/api/cart_detail|Get cart detail|JSON|JSON|
