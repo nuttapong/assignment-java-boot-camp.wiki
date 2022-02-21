@@ -11,3 +11,7 @@
 
 
 ## RESTful API
+|Method|Url|Description|Sample Valid Request Body|Sample Valid Response Body|
+|------|---|-----------|-------------------------|--------------------------|
+|GET|/api/search|Search product|JSON|JSON|
+|POST|/api/search|Search product|JSON|JSON|
