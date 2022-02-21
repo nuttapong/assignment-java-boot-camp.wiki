@@ -9,7 +9,6 @@
 7. สรุปผลการซื้อสินค้า
 
 
-
 ## RESTful API
 |Method|Url|Description|Sample Valid Request Body|Sample Valid Response Body|
 |------|---|-----------|-------------------------|--------------------------|
@@ -22,3 +21,4 @@
 |PUT|/api/confirm_order|Confirm order|JSON|JSON|
 |GET|/api/order_summary|Get order summary|JSON|JSON|
 
+## การทดสอบ TestCase
