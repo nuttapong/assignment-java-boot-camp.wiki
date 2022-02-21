@@ -1,1 +1,1 @@
-Welcome to the assignment-java-boot-camp wiki!
+[Java Bootcamp Assignment Week 01](/Assignment-Week-01)
