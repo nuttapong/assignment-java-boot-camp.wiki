@@ -12,7 +12,7 @@
 ## RESTful API
 |Method|Url|Description|Sample Valid Request Body|Sample Valid Response Body|
 |------|---|-----------|-------------------------|--------------------------|
-|GET|/api/search|Search product|JSON|JSON|
+|GET|/api/search/{title}|Search product|JSON|JSON|
 |GET|/api/get_product/{id}|Product detail|JSON|JSON|
 |POST|/api/add_order|Add product to cart|JSON|JSON|
 |GET|/api/cart_detail|Show products in cart|JSON|JSON|
