@@ -18,8 +18,8 @@ _(หมายเหตุ : สมมติให้ Flow การทำงา
 |GET|/api/shipping_address/{username}|Get Shipping Address|JSON|JSON|
 |GET|/api/search/{title}|Search product|JSON|JSON|
 |GET|/api/get_product/{id}|Product detail|JSON|JSON|
-|POST|/api/add_order|Add product to cart|JSON|JSON|
-|GET|/api/cart_detail|Show products in cart|JSON|JSON|
+|POST|/api/add_to_cart|Add product to cart|JSON|JSON|
+|GET|/api/cart_detail/{username}|Show products in cart|JSON|JSON|
 |GET|/api/checkout|Get customer's shipping info and order summary|JSON|JSON|
 |GET|/api/payment_method|Get payment method|JSON|JSON|
 |PUT|/api/confirm_order|Confirm order|JSON|JSON|
