@@ -12,6 +12,8 @@
 ## RESTful API
 |Method|Url|Description|Sample Valid Request Body|Sample Valid Response Body|
 |------|---|-----------|-------------------------|--------------------------|
+|GET|/api/userinfo/{username}|Get User Info|JSON|JSON|
+|GET|/api/shipping_address/{username}|Get Shipping Address|JSON|JSON|
 |GET|/api/search/{title}|Search product|JSON|JSON|
 |GET|/api/get_product/{id}|Product detail|JSON|JSON|
 |POST|/api/add_order|Add product to cart|JSON|JSON|
