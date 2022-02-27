@@ -15,12 +15,11 @@ _(หมายเหตุ : สมมติให้ Flow การทำงา
 |Method|Url|Description|Sample Valid Request Body|Sample Valid Response Body|
 |------|---|-----------|-------------------------|--------------------------|
 |GET|/api/userinfo/{username}|Get User Info|JSON|JSON|
-|GET|/api/shipping_address/{username}|Get Shipping Address|JSON|JSON|
 |GET|/api/search/{title}|Search product|JSON|JSON|
 |GET|/api/get_product/{id}|Product detail|JSON|JSON|
 |POST|/api/add_to_cart|Add product to cart|JSON|JSON|
 |GET|/api/cart_detail/{username}|Show products in cart|JSON|JSON|
-|GET|/api/checkout|Get customer's shipping info and order summary|JSON|JSON|
+|GET|/api/shipping_address/{username}|Get Shipping Address|JSON|JSON|
 |GET|/api/payment_method|Get payment method|JSON|JSON|
 |PUT|/api/confirm_order|Confirm order|JSON|JSON|
 |GET|/api/order_summary|Get order summary|JSON|JSON|
