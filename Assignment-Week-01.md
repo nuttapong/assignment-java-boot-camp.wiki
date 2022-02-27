@@ -23,5 +23,3 @@ _(หมายเหตุ : สมมติให้ Flow การทำงา
 |GET|/api/payment_method|Get payment method|JSON|JSON|
 |PUT|/api/confirm_order|Confirm order|JSON|JSON|
 |GET|/api/order_summary|Get order summary|JSON|JSON|
-
-## TestCase
